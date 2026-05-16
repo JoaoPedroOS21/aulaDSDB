@@ -1,0 +1,63 @@
+---
+title: "Meu_primeiro_projeto2"
+format: html
+editor: visual
+---
+
+# Título
+
+## Sub-título
+
+### Sub-Subtítulo
+
+#LISTA NÃO NUMERADA
+
+-   ITEM 1
+-   ITEM 2
+-   ITEM 3
+
+# LISTA NUMERADA
+
+1.  Item 1
+2.  Item 2
+3.  Item 3
+
+# Negrito e Itálico
+
+**negrito** *itálico*
+
+# Imagem
+
+`{r}1 + 1`
+
+![legenda](https://miro.medium.com/1*-8muILFEhglD5wXw-7nWag.png)
+
+
+Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see <https://quarto.org>.
+
+## Running Code
+
+When you click the **Render** button a document will be generated that includes both content and the output of embedded code. You can embed code like this:
+
+```{r}
+1 + 1
+```
+# comentário
+
+# atribuição
+
+x = 60\* 60
+
+ls() Lista os objetos criados rm(x) #Remove o objeto x ls() \# Lista os objetos criados
+
+rm(list = ls()) # Remove todos os objetos criados
+
+```{r}
+#| echo: false
+2 * 2
+```
+
+y <- 2*2
+y
+
+
