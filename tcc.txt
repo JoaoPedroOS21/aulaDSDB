@@ -2,3 +2,4 @@ Minha frase do TCC vai aqui.
 Adicionando mais uma linha para testar.
 tentando adicionar mais uma linha para esse segundo commit.
 Essa é uma linha esquecida  que vai emendar o commit.
+Última linha de modificação para o push final.
